@@ -1,0 +1,10 @@
+{
+  "archive": "05-wiiu-dualscreen.zip",
+  "archive_sha256": "10e411ce77d579724f2885adf08ea8ac96bd1513742b8d3268ad2547d3201943",
+  "original_root": "05-wiiu-dualscreen",
+  "directory": "wiiu-dualscreen",
+  "import_date": "2026-09-12",
+  "original_import_commit": "144001c7f6d23181230ef1d47bfcaf05d4998ad5",
+  "original_file_count": 40,
+  "original_file_bytes_verified": true
+}
