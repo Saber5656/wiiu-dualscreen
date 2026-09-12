@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: WASM core: 原点と終端を実機Cロジックで処理
+ok 1 - WASM core: 原点と終端を実機Cロジックで処理
+  ---
+  duration_ms: 4.314157
+  type: 'test'
+  ...
+# Subtest: WASM core: ドラッグ中のpress重複を防止
+ok 2 - WASM core: ドラッグ中のpress重複を防止
+  ---
+  duration_ms: 1.163077
+  type: 'test'
+  ...
+# Subtest: WASM core: 無効touchを無視
+ok 3 - WASM core: 無効touchを無視
+  ---
+  duration_ms: 1.656963
+  type: 'test'
+  ...
+# Subtest: WASM core: 入力型と範囲、reset
+ok 4 - WASM core: 入力型と範囲、reset
+  ---
+  duration_ms: 1.41656
+  type: 'test'
+  ...
+# Subtest: HTTP: APIはBearer認証必須
+ok 5 - HTTP: APIはBearer認証必須
+  ---
+  duration_ms: 27.354542
+  type: 'test'
+  ...
+# Subtest: HTTP: 異なるOriginは拒否
+ok 6 - HTTP: 異なるOriginは拒否
+  ---
+  duration_ms: 5.514531
+  type: 'test'
+  ...
+# Subtest: HTTP: JSON型、サイズ、MIMEを検証
+ok 7 - HTTP: JSON型、サイズ、MIMEを検証
+  ---
+  duration_ms: 13.059048
+  type: 'test'
+  ...
+# Subtest: HTTP: 静的UIとCSP、未定義API
+ok 8 - HTTP: 静的UIとCSP、未定義API
+  ---
+  duration_ms: 10.945144
+  type: 'test'
+  ...
+# Subtest: integration: HTTP→WASM Cコアのタッチ・解放・reset
+ok 9 - integration: HTTP→WASM Cコアのタッチ・解放・reset
+  ---
+  duration_ms: 34.953131
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 158.359093

@@ -1,0 +1,33 @@
+{
+  "reviewedDate": "2026-09-12",
+  "repositoriesOrDocs": [
+    {
+      "name": "wut",
+      "url": "https://github.com/devkitPro/wut",
+      "commit": null,
+      "vendored": false,
+      "buildVerified": false
+    },
+    {
+      "name": "OSScreen header",
+      "url": "https://github.com/devkitPro/wut/blob/master/include/coreinit/screen.h",
+      "commit": null,
+      "vendored": false,
+      "buildVerified": false
+    },
+    {
+      "name": "VPAD input header",
+      "url": "https://github.com/devkitPro/wut/blob/master/include/vpad/input.h",
+      "commit": null,
+      "vendored": false,
+      "buildVerified": false
+    },
+    {
+      "name": "Wii U Hacks Guide",
+      "url": "https://wiiu.hacks.guide/",
+      "commit": null,
+      "vendored": false,
+      "buildVerified": false
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+import {fileURLToPath} from 'node:url';import {makeServer,json,body,launch,isMain} from './http.mjs';import {createCore} from './core.mjs';
+export async function createServer({token,tls}){const core=await createCore();return makeServer({root:fileURLToPath(new URL('../public',import.meta.url)),token,tls,route:async({req,res,url})=>{if(url.pathname==='/api/state'){json(res,core.view());return true;}if(url.pathname==='/api/touch'&&req.method==='POST'){json(res,core.apply(await body(req)));return true;}if(url.pathname==='/api/reset'&&req.method==='POST'){json(res,core.reset());return true;}}});}
+if(isMain(import.meta.url))await launch(createServer,4105);

@@ -1,0 +1,36 @@
+# 出荷時の状態 · Wii U：GamePadをタッチしてTV上のオブジェクトを動かす
+
+基準日: 2026-09-12。実機完成率のような根拠のない割合は使わない。
+
+## 実装したもの
+
+- 実デバイス非依存のCタッチ処理とホスト検証
+- 同Cから作ったWASMバイナリとNode側結合テスト
+- OSScreen/VPAD/WHBProcによるWii U向けソースとCMake
+
+## 未実装または未検証
+
+- devkitProでのターゲットコンパイル・リンク
+- RPX/WUHBバイナリと実機での描画/タッチ/終了確認
+- ブラウザUIのE2E確認（クラウド環境の制限）
+
+## 検証した環境
+
+Linux / Node v22.16.0 / Python 3.13.5。ホストCがあるものはGCC/Clang、WASMはclangのwasm32を使用。ランタイム第三者パッケージは取得していない。devkitPro SDK、Wii U、GamePad、XD-Y4800、Text Loader、実LLMモデルはこの環境にはない。
+
+Node/Python/ホストCの結果は`verification/`のログを参照。完全な集計は一括パッケージの`VERIFICATION.md`。各個別ZIPはテストを単独実行できる。
+
+ブラウザE2Eは成功を確認していない。プロジェクト01〜04で実ブラウザを起動して試したが、ページ遷移が`net::ERR_BLOCKED_BY_ADMINISTRATOR`で拒否された。05/06/08では同じ制約があるためブラウザE2Eを繰り返さなかった。管理設定を迂回していない。したがってUI操作・WebRTC映像・モバイル動作を検証済みとは呼ばない。
+
+## 続きの記録
+
+Codexは出荷時ログを残したまま、ローカルの実行結果を`LOCAL_RESULTS.md`と`verification/local-*`へ追加する。失敗は原因別に記録し、未検証部分をチェックリストのチェックだけで完成にしない。
+
+## 最終出荷テストの集計
+
+| 層 | 件数 | 結果 |
+|---|---:|---|
+| node | 9 | PASS |
+| host-c | 1実行ファイル | PASS |
+
+`verification/cloud-summary.json`と各ログに記録。Cのassert数をNode/Pythonのテスト件数へ足していない。
