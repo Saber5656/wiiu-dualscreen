@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "initial presses=0",
+    "two canvas clicks: presses=2, down=false",
+    "reset: presses=0, x=5000, y=5000"
+  ],
+  "hardware": "NOT_RUN",
+  "date": "2026-09-13",
+  "method": "Codex in-app browser, CUA accessibility actions on live localhost server",
+  "pointer": "Mac mouse; not physical device touch",
+  "result": "PASS for listed operations only"
+}

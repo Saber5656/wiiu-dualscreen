@@ -39,3 +39,13 @@ Codexは出荷時ログを残したまま、ローカルの実行結果を`LOCAL
 ## ローカル確認の追記（2026-09-12）
 
 番号を外した独立リポジトリへ取り込み、既存のローカルテストを実行して合格。出荷時記録は維持した。詳細は[LOCAL_RESULTS.md](LOCAL_RESULTS.md)と[機械可読な結果](verification/local-summary.json)。ブラウザE2E・実機はNOT_RUN。
+
+
+## 2026-09-13の実装
+
+ブラウザーのタップ送信で押下/解除を保持し、通信失敗後の解除とリセット順序を修正。PCブラウザーの主要操作を確認。Wii Uターゲットビルド・実機起動はNOT_RUN。詳細はLOCAL_RESULTS.md。
+
+
+## 今回の最終到達点（2026-09-13）
+
+Node 13件PASS, ホストC 1件PASS。PCの内蔵ブラウザーで主要操作を確認済み。Wii U/GamePad/XD-Y4800を使った実機動作はNOT_RUN。詳細と最終ログはLOCAL_RESULTS.md。

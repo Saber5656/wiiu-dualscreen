@@ -1,0 +1,25 @@
+
+> wiiu-dualscreen@0.1.0 test
+> node --test tests/*.test.mjs
+
+✔ WASM core: 原点と終端を実機Cロジックで処理 (7.004709ms)
+✔ WASM core: ドラッグ中のpress重複を防止 (0.882708ms)
+✔ WASM core: 無効touchを無視 (0.545ms)
+✔ WASM core: 入力型と範囲、reset (0.496875ms)
+✔ HTTP: APIはBearer認証必須 (27.262292ms)
+✔ HTTP: 異なるOriginは拒否 (7.2575ms)
+✔ HTTP: JSON型、サイズ、MIMEを検証 (9.908333ms)
+✔ HTTP: 静的UIとCSP、未定義API (5.002041ms)
+✔ integration: HTTP→WASM Cコアのタッチ・解放・reset (34.556458ms)
+✔ two fast taps preserve both releases while the first request is pending (4.418792ms)
+✔ a failed request still allows queued release and the next gesture (0.369084ms)
+✔ coalescing motion retains the newest coordinates and resolves its callers (0.13ms)
+✔ reset is ordered between outstanding touch and the next gesture (0.088916ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 199.060125
